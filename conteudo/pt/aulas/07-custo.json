@@ -370,7 +370,7 @@
         {
           "rot": "No terminal · git clone baixa uma cópia do repositório; depois confira um mod antes de instalar",
           "icone": "lupa",
-          "conteudo": "git clone https://github.com/inematds/inema-mods\nclaude plugin validate ./inema-mods/mods/<pasta-do-mod>"
+          "conteudo": "git clone https://github.com/linnoff88-dev/arckhe-inema-mods\nclaude plugin validate ./inema-mods/mods/<pasta-do-mod>"
         },
         {
           "rot": "No terminal · abrir sem nenhuma customização",
@@ -487,7 +487,7 @@
           "id": "e5",
           "titulo": "E5 · Conferir um mod antes de instalar (opcional)",
           "min": "10 min",
-          "texto": "Baixe os mods do inematds/inema-mods. Com git clone (o comando que baixa uma cópia do repositório para o seu computador, no bloco acima) ou, no GitHub, pelo botão Code → Download ZIP (descompacte). Escolha um mod da pasta mods e rode claude plugin validate apontando para a pasta dele. Leia as linhas hooks: e calls:. Não precisa instalar; se quiser, siga o README do mod.",
+          "texto": "Baixe os mods do linnoff88-dev/inema-mods. Com git clone (o comando que baixa uma cópia do repositório para o seu computador, no bloco acima) ou, no GitHub, pelo botão Code → Download ZIP (descompacte). Escolha um mod da pasta mods e rode claude plugin validate apontando para a pasta dele. Leia as linhas hooks: e calls:. Não precisa instalar; se quiser, siga o README do mod.",
           "pronto": "você anotou o nome do mod, os eventos de hooks:, o que ele pede em calls: e, em uma frase, o que ele faz."
         }
       ]
@@ -594,7 +594,7 @@
         },
         {
           "t": "inema-mods: 18 mods em português testados",
-          "href": "https://github.com/inematds/inema-mods",
+          "href": "https://github.com/linnoff88-dev/arckhe-inema-mods",
           "icone": "git"
         }
       ]
