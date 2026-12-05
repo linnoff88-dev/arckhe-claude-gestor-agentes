@@ -32,18 +32,18 @@ Legenda: ðŸ§  sessÃ£o com o Nei Â· âš™ï¸ script/timer Â· ðŸ�
 7. âš™ï¸ Publicar: commit + `gh repo create linnoff88-dev/claude-gestor-de-agentes-v72 --public --source . --push` + GitHub Pages da raiz.
 8. ðŸ¤– Explicavideos: roteiro, visual e capa por aula (`~/projetos/output/claude-gestor-agentes-videos/cga-aN/`).
 9. âš™ï¸ Avatar no estÃºdio HeyGen + render: `tools/lote.sh cga-aN â€¦` (longrun) â†’ `entrega/cga-aN.mp4`.
-10. âš™ï¸ YouTube lives7 + bot v3 + inemaytbot: `tools/plano16.sh` (dry-run) â†’ `tools/publica16.sh` (ou `tools/auto.sh`).
+10. âš™ï¸ YouTube lives7 + bot v3 + arckheytbot: `tools/plano16.sh` (dry-run) â†’ `tools/publica16.sh` (ou `tools/auto.sh`).
 11. âš™ï¸ VÃ­deos no curso: release `video-v1.0.0` + `tools/embute.py` â†’ `gerar.py` â†’ push.
 12. âš™ï¸ Portal: skill `atualiza-portal` (curso em `courses.ts` + trilha Agentes Jarvis + enrichment) e vÃ­deos em `videoUpdatesData`.
 13. ðŸ§  r7ex 9:16 da novidade: `~/projetos/r7ex/edicoes/2026-10-28-claude-gestor-agentes/` â†’ `producao/producao.py --add` â†’ fila do lives7.
 14. ðŸ§  Telegram ARCKHÉ.CCODE (skill `postar-telegram`) + MENU.
 
 ## Mais no ARCKHÉ
-- [Ficha completa deste curso](https://www.inema.club/cursos/388-claude-como-gestor-de-agentes-saia-do-chat-e-coordene-uma-equipe-de-agentes/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/)
 
-ConteÃºdo aberto e gratuito Â· formato INEMA Learning v7.2 Â· ARCKHÉ
+ConteÃºdo aberto e gratuito Â· formato ARCKHÉ Learning v7.2 Â· ARCKHÉ
 
 ---
 
